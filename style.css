@@ -1,0 +1,92 @@
+body {
+  background: linear-gradient(135deg, #66e0ff 0%, #c2ffd8 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.10);
+  padding: 2rem;
+}
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.profile-img {
+  display: block;
+  margin: 0 auto 1rem auto;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #50c8ff;
+  background: #eafcff;
+}
+h1 {
+  margin: 0.5rem 0 0.2rem 0;
+  font-size: 2.2rem;
+  color: #1a3947;
+}
+h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #34b3a0;
+  font-weight: normal;
+}
+.bio {
+  color: #555;
+  font-size: 1rem;
+  margin-top: 0.7rem;
+  margin-bottom: 0;
+}
+section {
+  margin-bottom: 2rem;
+}
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  list-style: none;
+  padding: 0;
+}
+.skills li {
+  background: #eafcff;
+  color: #1689a7;
+  padding: 0.5rem 1rem;
+  border-radius: 1em;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+.project {
+  background: #f7fff9;
+  padding: 1rem;
+  border-radius: 1em;
+  box-shadow: 0 2px 8px rgba(52,179,160,0.07);
+}
+.project h4 {
+  margin: 0 0 0.4rem 0;
+  color: #28aa91;
+}
+.project a {
+  color: #1689a7;
+  text-decoration: none;
+  font-weight: 600;
+}
+section h3 {
+  color: #1596bc;
+  margin-bottom: 0.8rem;
+}
+@media (max-width: 700px) {
+  .container {
+    padding: 1rem;
+  }
+}
